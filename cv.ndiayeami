@@ -1,0 +1,64 @@
+import streamlit as st
+
+st.set_page_config(page_title="CV - Amy Ndiaye", page_icon="📄")
+
+st.title("Amy Ndiaye")
+st.subheader("Étudiante en Géomatique")
+
+st.write("""
+📍 Dakar, Sénégal  
+📧 amy170354@gmail.com  
+📞 +221 77 415 92 82
+""")
+
+st.header("Profil")
+
+st.write("""
+Étudiante en **BTS Géomatique**, passionnée par la cartographie,
+les systèmes d'information géographique (SIG) et l'analyse spatiale.
+Je souhaite développer mes compétences dans la gestion et l'analyse
+des données géospatiales et poursuivre mes études en licence
+professionnelle géomètre-géomaticien.
+""")
+
+st.header("Formation")
+
+st.write("""
+**BTS Géomatique**  
+2024 – 2026
+""")
+
+st.header("Compétences")
+
+st.write("""
+- QGIS  
+- ArcGIS  
+- Télédétection  
+- Cartographie numérique  
+- Analyse spatiale  
+- Microsoft Word / Excel / PowerPoint
+""")
+
+st.header("Projet académique")
+
+st.write("""
+**Projet de mémoire :**
+Séquestration du carbone dans les mangroves et analyse
+des biens et services écosystémiques.
+""")
+
+st.header("Langues")
+
+st.write("""
+- Français : Courant  
+- Anglais : Intermédiaire
+""")
+
+st.header("Centres d'intérêt")
+
+st.write("""
+- Cartographie  
+- Technologie  
+- Environnement  
+- Analyse territoriale
+""")
